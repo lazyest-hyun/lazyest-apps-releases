@@ -1,6 +1,6 @@
 # Lazyest Apps
 
-[**Mac용 앱 다운로드 · 0.13.0 · 5.9 MB**](https://github.com/lazyest-hyun/lazyest-apps-releases/releases/download/v0.13.0/Lazyest-Apps-0.13.0-arm64.dmg)　 [도구 25개 보기](TOOLS.md)　 [릴리스 노트](https://github.com/lazyest-hyun/lazyest-apps-releases/releases/tag/v0.13.0)　 [English](#english)
+[**Mac용 앱 다운로드 · 0.13.0 · 5.9 MB**](https://github.com/lazyest-hyun/lazyest-apps-releases/releases/download/v0.13.0/Lazyest-Apps-0.13.0-arm64.dmg)　 [도구 25개와 화면 미리보기](TOOLS.md)　 [릴리스 노트](https://github.com/lazyest-hyun/lazyest-apps-releases/releases/tag/v0.13.0)　 [English](#english)
 
 **Apple Silicon · macOS 14 이상 · 한국어 및 영어**  
 Developer ID로 서명하고 Apple 공증을 받은 앱과 설치 디스크입니다.
@@ -38,7 +38,7 @@ Word·한글 파일은 사본으로 저장합니다. 변환하면 서식이나 �
 
 [**Download Lazyest Apps for Mac**](https://github.com/lazyest-hyun/lazyest-apps-releases/releases/download/v0.13.0/Lazyest-Apps-0.13.0-arm64.dmg) · Apple Silicon · macOS 14 or later · [SHA-256](https://github.com/lazyest-hyun/lazyest-apps-releases/releases/download/v0.13.0/SHA256SUMS)
 
-Open the DMG, drag **Lazyest Apps** to **Applications**, then launch it there. Choose **Documents** or **Browser** in **My tools**. Click **Download & install**, then **Enable & open**. Browse [all 25 official tools](TOOLS.md) in **Discover**. Downloads require an internet connection. No GitHub account is needed.
+Open the DMG, drag **Lazyest Apps** to **Applications**, then launch it there. Choose **Documents** or **Browser** in **My tools**. Click **Download & install**, then **Enable & open**. See [all 25 tools and screenshots](TOOLS.md) or open **Discover** in the app. Downloads require an internet connection. No GitHub account is needed.
 
 ![Browser and Documents give you five workspaces in the dark theme](images/workspaces.png)
 
