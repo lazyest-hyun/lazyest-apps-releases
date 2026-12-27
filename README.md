@@ -1,19 +1,50 @@
 # Lazyest Apps
 
-Mac에서 웹과 문서 작업을 이어 가세요. 웹에서 고른 표를 바로 계산하고, 문서 속 사진을 손본 다음, 명단을 PDF 양식에 채울 수 있습니다.
+[**Mac용 앱 다운로드 · 0.13.0 · 5.9 MB**](https://github.com/lazyest-hyun/lazyest-apps-releases/releases/download/v0.13.0/Lazyest-Apps-0.13.0-arm64.dmg)　 [릴리스 노트](https://github.com/lazyest-hyun/lazyest-apps-releases/releases/tag/v0.13.0)　 [English](#english)
 
-**Apple Silicon Mac · macOS 14 이상 · 한국어 / English**
+**Apple Silicon · macOS 14 이상 · 한국어 및 영어**  
+Developer ID로 서명하고 Apple 공증을 받은 앱과 설치 디스크입니다.
 
-## 공식 배포처
+브라우저에서 고른 표를 계산하고, 문서 속 그림을 고치고, 여러 파일을 한 PDF로 묶어 보세요. 한 앱에서 작업을 이어 가고, 필요한 도구만 추가할 수 있습니다.
 
-이 저장소는 Lazyest Apps와 공식 플러그인의 배포 전용입니다. 첫 공개 설치본을 준비하고 있습니다.
+![도구 여섯 개와 함께 쓰기 조합을 보여주는 Lazyest Apps 첫 홈](images/home.png)
 
-- **문서**에서 한글·Word, 표, PDF와 이미지를 함께 다룹니다. 원본이 필요한 작업은 사본으로 저장하세요.
-- **브라우저**에서는 원하는 행과 열만 골라 표나 문서로 보낼 수 있습니다.
-- **⌘K**를 누르고 작업 이름이나 열어 둔 파일 이름을 검색하세요.
+## 처음 사용하기
 
-## 개인정보와 권한
+1. 받은 DMG를 열고 **Lazyest Apps**를 **응용 프로그램**으로 옮긴 뒤 거기서 실행하세요.
+2. **내 도구**에서 **문서**나 **브라우저**를 선택하세요. **찾아보기**에는 공식 도구 25개가 있습니다.
+3. **받아서 설치**를 누른 다음 **켜고 열기**를 누르세요. 새 도구를 받을 때는 인터넷 연결이 필요합니다. GitHub 계정은 필요 없습니다.
 
-도구를 검색하는 데 로그인이 필요하지 않습니다. 공식 플러그인을 받거나 업데이트를 확인할 때 GitHub에 연결합니다. 웹 탐색이나 외부 AI 요청은 선택한 서비스의 정책을 따릅니다. 시스템 권한이 필요한 기능은 해당 작업을 시작할 때 확인하세요.
+| 하려는 일 | 시작하는 곳 |
+| --- | --- |
+| 한글 양식을 채우고 Excel을 PDF로 저장 | **⌘O**로 파일을 열고 **문서** 선택 |
+| PDF 합치기, 이미지에서 글자 읽기 | **⌘K**에 작업 이름 입력 |
+| 웹에서 자료를 모아 정리하기 | **브라우저**와 **문서**를 켜고 작업 공간 전환 |
+| 메모와 계산기를 가까이 두기 | **내 도구 → 위젯**에서 고른 뒤 **⌘4**로 작은 창 열기 · 브라우저에서는 **⌥⌘4** |
 
-오류를 제보할 때는 앱과 macOS 버전, 재현 순서를 적어 주세요. 공개 글에 원본 문서, 개인정보, 암호 또는 API 키를 올리지 마세요.
+Word·한글 파일은 사본으로 저장합니다. 변환하면 서식이나 쪽 배치가 달라질 수 있습니다. 전자서명이나 추출 제한이 있는 PDF는 편집·병합이 제한됩니다. 브라우저 탭을 다음에도 쓰려면 종료 전에 탭 묶음으로 저장하세요.
+
+## 업데이트와 폴더 설치
+
+- **설정 → 공식 플러그인 → 업데이트 확인**에서 새 버전을 확인하고 원하는 도구만 선택하세요. 이전에 폴더를 연결했다면 **설정 → 공식 목록 사용**으로 돌아갈 수 있습니다.
+- 파일로 설치할 때만 [공식 도구 모음 ZIP](https://github.com/lazyest-hyun/lazyest-apps-releases/releases/download/plugins-0.13.0/Plugins.zip)을 미리 풀어 두세요. **설정 → 폴더 연결…**에서 `Plugins` 폴더를 고른 뒤 **찾아보기**에서 원하는 도구를 선택하고 **설치 → 켜고 열기**를 누르세요.
+- 일부 기능에는 외부 계정, AI 모델 또는 macOS 권한이 필요합니다. 별도 앱인 Lazyest Display와 시스템 한글 입력기는 이 설치 파일에 포함되지 않습니다.
+
+목록을 보거나 앱 안에서 공식 도구를 검색할 때는 인터넷을 사용하지 않습니다. 도구 다운로드와 업데이트 확인 시 GitHub에 연결합니다. 웹과 외부 AI 기능에는 선택한 서비스의 개인정보 처리방침이 적용됩니다.
+
+[문제 제보](https://github.com/lazyest-hyun/lazyest-apps-releases/issues/new)에는 앱·macOS 버전과 재현 순서만 적어 주세요. 공개 글에 개인 문서, 암호, 인증 키를 올리지 마세요.
+
+## English
+
+[**Download Lazyest Apps for Mac**](https://github.com/lazyest-hyun/lazyest-apps-releases/releases/download/v0.13.0/Lazyest-Apps-0.13.0-arm64.dmg) · Apple Silicon · macOS 14 or later · [SHA-256](https://github.com/lazyest-hyun/lazyest-apps-releases/releases/download/v0.13.0/SHA256SUMS)
+
+Open the DMG, drag **Lazyest Apps** to **Applications**, then launch it there. Choose **Documents** or **Browser** in **My tools**. Click **Download & install**, then **Enable & open**. **Discover** lists all 25 official tools. Downloads require an internet connection. No GitHub account is needed.
+
+![Browser and Documents give you five workspaces in the dark theme](images/workspaces.png)
+
+- **⌘O** opens a file. **⌘K** finds tools and actions like “merge PDFs”. **⌘4** opens your widgets in a compact window. In Browser, use **⌥⌘4**.
+- **Documents** handles text, spreadsheets, PDFs and images. Word and Hancom files save as copies. Conversion can change formatting. Editing and merging may be restricted for signed or protected PDFs.
+- Choose **Settings → Official plugins → Check for updates** to review available versions. To switch from a folder, select **Use official catalog**.
+- For a local library, extract [Plugins.zip](https://github.com/lazyest-hyun/lazyest-apps-releases/releases/download/plugins-0.13.0/Plugins.zip) in advance. In **Settings → Choose folder…**, select the `Plugins` folder. Open **Discover** and choose **Install → Enable & open** for each tool you need.
+
+Official downloads and update checks connect to GitHub. Some features need a service account, AI model or macOS permission. Lazyest Display and the system-wide Korean input method are separate installs. [Report an issue](https://github.com/lazyest-hyun/lazyest-apps-releases/issues/new) with the versions and steps to reproduce. Keep personal files and credentials private.
