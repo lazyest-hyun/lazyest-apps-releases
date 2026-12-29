@@ -1,17 +1,17 @@
 # 공식 도구 25개 · Official tools
 
-[앱 설치하기 · Get the app](README.md)　 [0.14.0](https://github.com/lazyest-hyun/lazyest-apps-releases/releases/tag/v0.14.0)
+[앱 설치하기 · Get the app](README.md)　 [0.14.1](https://github.com/lazyest-hyun/lazyest-apps-releases/releases/tag/v0.14.1)
 
 **찾아보기**에서 아래 도구를 검색하세요. **문서** 하나로 한글·Word, 표, PDF와 이미지를 함께 다룰 수 있습니다. **⌘K**에서는 ‘PDF 합치기’, ‘피벗’처럼 작업 이름으로도 찾을 수 있습니다.
 
-Search **Discover** for a tool or press **⌘K** to find an action. The sizes below are individual downloads for the 0.14.0 release.
+Search **Discover** for a tool or press **⌘K** to find an action. The sizes below are individual downloads for the 0.14.1 release.
 
 | 브라우저 · 두 자료 나란히 보기 | Planner · Resolve a conflict |
 | :---: | :---: |
 | ![앱의 연습용 웹페이지 두 개를 나란히 연 브라우저](images/tools/browser-ko.png) | ![Two overlapping appointments in the Planner example](images/tools/planner-en.png) |
 
-이름에 링크가 있는 도구 17개는 연습 화면을 볼 수 있습니다. 한국어는 다크 모드, 영어는 라이트 모드입니다.<br>
-Select a linked tool name to preview sample content in Korean (dark) or English (light).
+도구 이름을 누르면 한국어 또는 영어 화면이 열립니다. 미리보기 20개에는 예시 자료와 가상 기기를 사용했습니다.<br>
+Open a linked name for a Korean or English preview. All 20 previews use examples or simulated devices.
 
 ## AI · 자동화 · AI & flows
 
@@ -50,10 +50,10 @@ Select a linked tool name to preview sample content in Korean (dark) or English 
 
 | 도구 · Tool | 하는 일 | What you can do | 다운로드 |
 | --- | --- | --- | ---: |
-| **입력** · Input | 한영 전환 · 키 배치 · 기기별 스크롤 | Language · keys · per-device scrolling | 656 KB |
-| **바로가기** · Launcher | 앱 단축키 · 웹 바로가기 | App shortcuts · web links | 369 KB |
-| **전원** · Power | 전원별 잠자기 · 화면 잠금 · 덮개 동작 | Idle sleep · screen lock · lid | 296 KB |
-| **화면** · Desktop | 스크린샷 저장 위치 · 배경화면 · Dock | Screenshots · wallpaper · Dock | 399 KB |
+| [**입력**](images/tools/input-ko.png) · [Input](images/tools/input-en.png) | 한영 전환 · 키 배치 · 기기별 스크롤 | Language · keys · per-device scrolling | 709 KB |
+| **바로가기** · Launcher | 앱 단축키 · 웹 바로가기 | App shortcuts · web links | 378 KB |
+| [**전원**](images/tools/power-ko.png) · [Power](images/tools/power-en.png) | 충전·배터리별 잠금과 잠자기 | Lock and sleep rules for battery and power | 349 KB |
+| [**화면**](images/tools/desktop-ko.png) · [Desktop](images/tools/desktop-en.png) | 스크린샷 저장 위치 · 배경화면 · Dock | Screenshots · wallpaper · Dock | 449 KB |
 | [**파일**](images/tools/shelf-ko.png) · [Files](images/tools/shelf-en.png) | 두 폴더를 나란히 보고 파일을 모아 한 번에 첨부 | Browse folders side by side and drag files together | 398 KB |
 | **용량** · Storage | 용량 확인 · 중복 파일 · 남은 앱 데이터 | Disk usage · duplicates · leftovers | 2.1 MB |
 | **원격** · Remote | Mac 화면 공유 · 연결 주소 저장 | Screen Sharing · saved Macs | 247 KB |

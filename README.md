@@ -1,6 +1,6 @@
 # Lazyest Apps
 
-[**Mac용 앱 다운로드 · 0.14.0 · 5.9 MB**](https://github.com/lazyest-hyun/lazyest-apps-releases/releases/download/v0.14.0/Lazyest-Apps-0.14.0-arm64.dmg)　 [도구 25개와 화면 미리보기](TOOLS.md)　 [릴리스 노트](https://github.com/lazyest-hyun/lazyest-apps-releases/releases/tag/v0.14.0)　 [English](#english)
+[**Mac용 앱 다운로드 · 0.14.1 · 6.0 MB**](https://github.com/lazyest-hyun/lazyest-apps-releases/releases/download/v0.14.1/Lazyest-Apps-0.14.1-arm64.dmg)　 [도구 25개와 화면 미리보기](TOOLS.md)　 [릴리스 노트](https://github.com/lazyest-hyun/lazyest-apps-releases/releases/tag/v0.14.1)　 [English](#english)
 
 **Apple Silicon · macOS 14 이상 · 한국어 및 영어**  
 Developer ID로 서명하고 Apple 공증을 받은 앱과 설치 디스크입니다.
@@ -28,11 +28,17 @@ Word·한글 파일은 사본으로 저장합니다. 변환하면 서식이나 �
 
 사이드바를 줄이면 아이콘만 남습니다. **⌘K**에서는 예전 도구 이름이나 한글 초성으로도 검색할 수 있습니다.
 
+## Mac 설정
+
+- **설정 → 권한 관리**에서 용도를 확인하세요. **모두 확인**은 세 권한의 상태만 읽습니다. ⓘ를 누르면 설정 방법이 열립니다.
+- [입력](images/tools/input-ko.png)에서는 키보드별 배치와 기기별 스크롤 방향을, [화면](images/tools/desktop-ko.png)에서는 배경 클릭과 Dock 동작을 고를 수 있습니다.
+- [전원](images/tools/power-ko.png)에서는 충전 중과 배터리 사용 중의 규칙을 나란히 설정하세요. 덮개를 닫을 때 잠금과 계속 실행을 각각 선택한 뒤 **시작**을 누르세요. 일부 동작에는 관리자 승인이 필요합니다.
+
 ## 업데이트와 폴더 설치
 
 - 앱을 업데이트하려면 실행 중인 앱을 종료하고 새 버전으로 교체하세요. 도구는 개별 업데이트할 수 있습니다.
-- **설정 → 공식 플러그인 → 업데이트 확인**에서 새 버전을 확인하고 원하는 도구만 선택하세요. 이전에 폴더를 연결했다면 **설정 → 공식 목록 사용**으로 돌아갈 수 있습니다.
-- 파일로 설치할 때만 [공식 도구 모음 ZIP](https://github.com/lazyest-hyun/lazyest-apps-releases/releases/download/plugins-0.14.0/Plugins.zip)을 미리 풀어 두세요. **설정 → 폴더 연결…**에서 `Plugins` 폴더를 고른 뒤 **찾아보기**에서 원하는 도구를 선택하고 **설치 → 켜고 열기**를 누르세요.
+- **설정 → 업데이트 확인**에서 새 버전을 확인하고 원하는 도구만 선택하세요. 이전에 폴더를 연결했다면 **설정 → 공식 목록 사용**으로 돌아갈 수 있습니다.
+- 파일로 설치할 때만 [공식 도구 모음 ZIP](https://github.com/lazyest-hyun/lazyest-apps-releases/releases/download/plugins-0.14.1/Plugins.zip)을 미리 풀어 두세요. **설정 → 폴더 연결…**에서 `Plugins` 폴더를 고른 뒤 **찾아보기**에서 원하는 도구를 선택하고 **설치 → 켜고 열기**를 누르세요.
 - 일부 기능에는 외부 계정, AI 모델 또는 macOS 권한이 필요합니다. 별도 앱인 Lazyest Display와 시스템 한글 입력기는 이 설치 파일에 포함되지 않습니다.
 
 목록을 보거나 앱 안에서 공식 도구를 검색할 때는 인터넷을 사용하지 않습니다. 도구 다운로드와 업데이트 확인 시 GitHub에 연결합니다. 웹과 외부 AI 기능에는 선택한 서비스의 개인정보 처리방침이 적용됩니다.
@@ -41,7 +47,7 @@ Word·한글 파일은 사본으로 저장합니다. 변환하면 서식이나 �
 
 ## English
 
-[**Download Lazyest Apps for Mac**](https://github.com/lazyest-hyun/lazyest-apps-releases/releases/download/v0.14.0/Lazyest-Apps-0.14.0-arm64.dmg) · Apple Silicon · macOS 14 or later · [SHA-256](https://github.com/lazyest-hyun/lazyest-apps-releases/releases/download/v0.14.0/SHA256SUMS)
+[**Download Lazyest Apps for Mac**](https://github.com/lazyest-hyun/lazyest-apps-releases/releases/download/v0.14.1/Lazyest-Apps-0.14.1-arm64.dmg) · Apple Silicon · macOS 14 or later · [SHA-256](https://github.com/lazyest-hyun/lazyest-apps-releases/releases/download/v0.14.1/SHA256SUMS)
 
 Open the DMG, drag **Lazyest Apps** to **Applications**, then launch it there. Choose **Documents** or **Browser** in **My tools**. Click **Download & install**, then **Enable & open**. See [all 25 tools and screenshots](TOOLS.md) or open **Discover** in the app. Downloads require an internet connection. No GitHub account is needed.
 
@@ -50,7 +56,9 @@ Open the DMG, drag **Lazyest Apps** to **Applications**, then launch it there. C
 - Collapse the sidebar to icons. In **Files**, browse two folders side by side or press **⌘B** to gather files on the shelf. Open **Input** to customize keyboards and scrolling for each device.
 - **⌘O** opens a file. **⌘K** finds tools and actions like “merge PDFs”. **⌘4** opens your widgets in a compact window. In Browser, use **⌥⌘4**.
 - **Documents** handles text, spreadsheets, PDFs and images. Word and Hancom files save as copies. Conversion can change formatting. Editing and merging may be restricted for signed or protected PDFs.
-- To update the app, quit it and replace it with the new version. Choose **Settings → Official plugins → Check for updates** to review available versions. To switch from a folder, select **Use official catalog**.
-- For a local library, extract [Plugins.zip](https://github.com/lazyest-hyun/lazyest-apps-releases/releases/download/plugins-0.14.0/Plugins.zip) in advance. In **Settings → Choose folder…**, select the `Plugins` folder. Open **Discover** and choose **Install → Enable & open** for each tool you need.
+- **Settings → Permissions** shows what each permission does. **Check all** reads three statuses. Select ⓘ for setup steps.
+- [Input](images/tools/input-en.png) lets you set keyboard layouts and scrolling per device. [Desktop](images/tools/desktop-en.png) controls desktop clicks and the Dock. In [Power](images/tools/power-en.png), compare battery and plugged-in rules, then click **Start**. Some lid options require administrator approval.
+- To update the app, quit it and replace it with the new version. Choose **Settings → Check for updates** to review available versions. To switch from a folder, select **Use official catalog**.
+- For a local library, extract [Plugins.zip](https://github.com/lazyest-hyun/lazyest-apps-releases/releases/download/plugins-0.14.1/Plugins.zip) in advance. In **Settings → Connect folder…**, select the `Plugins` folder. Open **Discover** and choose **Install → Enable & open** for each tool you need.
 
 Official downloads and update checks connect to GitHub. Some features need a service account, AI model or macOS permission. Lazyest Display and the system-wide Korean input method are separate installs. [Report an issue](https://github.com/lazyest-hyun/lazyest-apps-releases/issues/new) with the versions and steps to reproduce. Keep personal files and credentials private.
