@@ -1,0 +1,29 @@
+name: 문제 제보 · Bug report
+description: Lazyest Apps 사용 중 생긴 문제 · Something went wrong
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Lazyest Apps · 공개 글 / Public issue**
+        암호, 키, 개인 문서, 입력 내용, 원본 로그를 올리지 마세요. [보안 문제는 비공개로 제보하세요.](https://github.com/lazyest-hyun/lazyest-apps-releases/security/advisories/new)
+        Omit credentials, personal files, typed text and raw logs. [Report security issues privately.](https://github.com/lazyest-hyun/lazyest-apps-releases/security/advisories/new)
+  - type: input
+    id: environment
+    attributes:
+      label: macOS · 도구 이름과 앱 버전 / macOS and tool name and app versions
+      description: 아는 범위만 적어 주세요. Share what you know.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 재현 순서 / Steps to reproduce
+      placeholder: "파일 열기, 도구 설치 등 · opening a file or adding a tool"
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: 기대한 결과와 실제 결과 / Expected and actual results
+    validations:
+      required: true
