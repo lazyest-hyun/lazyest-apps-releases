@@ -1,10 +1,10 @@
 # 공식 도구 25개 · Official tools
 
-[앱 설치하기 · Get the app](README.md)　 [0.14.1](https://github.com/lazyest-hyun/lazyest-apps-releases/releases/tag/v0.14.1)
+[앱 설치하기 · Get the app](README.md)　 [0.15.0](https://github.com/lazyest-hyun/lazyest-apps-releases/releases/tag/v0.15.0)
 
 **찾아보기**에서 아래 도구를 검색하세요. **문서** 하나로 한글·Word, 표, PDF와 이미지를 함께 다룰 수 있습니다. **⌘K**에서는 ‘PDF 합치기’, ‘피벗’처럼 작업 이름으로도 찾을 수 있습니다.
 
-Search **Discover** for a tool or press **⌘K** to find an action. The sizes below are individual downloads for the 0.14.1 release.
+Search **Discover** for a tool or press **⌘K** to find an action. The sizes below are individual downloads for the 0.15.0 release.
 
 | 브라우저 · 두 자료 나란히 보기 | Planner · Resolve a conflict |
 | :---: | :---: |
@@ -42,7 +42,7 @@ Open a linked name for a Korean or English preview. All 20 previews use examples
 | [**비교**](images/tools/compare-ko.png) · [Compare](images/tools/compare-en.png) | 문서·코드 비교 · 변경 부분만 복원 | Compare text and code · restore individual edits | 236 KB |
 | **개발** · Dev Tools | 개발 도구 설치 경로 · 공식 안내 | Developer tools · setup guides | 280 KB |
 | [**회의록**](images/tools/meetings-ko.png) · [Meetings](images/tools/meetings-en.png) | 발언 시각 · 결정과 할 일 | Trace decisions and tasks back to speakers | 377 KB |
-| [**일정**](images/tools/planner-ko.png) · [Planner](images/tools/planner-en.png) | 일정 추가 · 겹침 확인 | Schedule and check conflicts | 653 KB |
+| [**일정**](images/tools/planner-ko.png) · [Planner](images/tools/planner-en.png) | 일정 추가 · 겹침 확인 | Schedule and check conflicts | 654 KB |
 | [**시계**](images/tools/zones-ko.png) · [Clock](images/tools/zones-en.png) | 도시별 시각 · 공통 근무 시간 | City clocks and shared working hours | 151 KB |
 | [**계산기**](images/tools/calculator-ko.png) · [Calculator](images/tools/calculator-en.png) | 계산 메모와 단위 변환 | Calculate in notes and convert units | 202 KB |
 
@@ -50,10 +50,10 @@ Open a linked name for a Korean or English preview. All 20 previews use examples
 
 | 도구 · Tool | 하는 일 | What you can do | 다운로드 |
 | --- | --- | --- | ---: |
-| [**입력**](images/tools/input-ko.png) · [Input](images/tools/input-en.png) | 한영 전환 · 키 배치 · 기기별 스크롤 | Language · keys · per-device scrolling | 709 KB |
-| **바로가기** · Launcher | 앱 단축키 · 웹 바로가기 | App shortcuts · web links | 378 KB |
-| [**전원**](images/tools/power-ko.png) · [Power](images/tools/power-en.png) | 충전·배터리별 잠금과 잠자기 | Lock and sleep rules for battery and power | 349 KB |
-| [**화면**](images/tools/desktop-ko.png) · [Desktop](images/tools/desktop-en.png) | 스크린샷 저장 위치 · 배경화면 · Dock | Screenshots · wallpaper · Dock | 449 KB |
+| [**입력**](images/tools/input-ko.png) · [Input](images/tools/input-en.png) | 한영 전환 · 키 배치 · 기기별 스크롤 | Language · keys · per-device scrolling | 706 KB |
+| **바로가기** · Launcher | 앱 단축키 · 웹 바로가기 | App shortcuts · web links | 379 KB |
+| [**전원**](images/tools/power-ko.png) · [Power](images/tools/power-en.png) | 충전·배터리별 잠금과 잠자기 | Lock and sleep rules for battery and power | 368 KB |
+| [**화면**](images/tools/desktop-ko.png) · [Desktop](images/tools/desktop-en.png) | 스크린샷 저장 위치 · 배경화면 · Dock | Screenshots · wallpaper · Dock | 460 KB |
 | [**파일**](images/tools/shelf-ko.png) · [Files](images/tools/shelf-en.png) | 두 폴더를 나란히 보고 파일을 모아 한 번에 첨부 | Browse folders side by side and drag files together | 398 KB |
 | **용량** · Storage | 용량 확인 · 중복 파일 · 남은 앱 데이터 | Disk usage · duplicates · leftovers | 2.1 MB |
 | **원격** · Remote | Mac 화면 공유 · 연결 주소 저장 | Screen Sharing · saved Macs | 247 KB |

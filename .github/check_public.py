@@ -16,7 +16,7 @@ FILES = {
     ".github/ISSUE_TEMPLATE/bug.yml", ".github/ISSUE_TEMPLATE/idea.yml",
     ".github/ISSUE_TEMPLATE/config.yml", ".github/workflows/public-files.yml",
     ".github/check_public.py",
-    "TOOLS.md", "images/home.png", "images/workspaces.png", "channels/native-v1.json",
+    "TOOLS.md", "images/home.png", "images/workspaces.png", "channels/native-v1.json", "channels/native-v2.json",
 }
 PRIVATE = re.compile(
     r"/(?:Users|home)/[^\s/]+/|file:[/]{2}|-----BEGIN [\w ]*PRIVATE KEY-----"
@@ -31,7 +31,7 @@ def check(ok, message):
         raise SystemExit(message)
 
 def allowed(name):
-    return name in FILES or name == "channels/native-v2.json" or re.fullmatch(r"images/tools/[a-z][a-z0-9-]*-(ko|en)\.png", name)
+    return name in FILES or re.fullmatch(r"images/tools/[a-z][a-z0-9-]*-(ko|en)\.png", name)
 
 def privacy(data):
     check(not PRIVATE.search(data) and "\0" not in data, "Possible private data. Review files and commit messages.")
@@ -159,15 +159,15 @@ check(FILES <= files.keys(), "Missing public files: " + ", ".join(sorted(FILES -
 for name, data in files.items():
     if name.endswith((".md", ".yml")):
         links(name, data)
-# Keep v1 available for older clients. v2 lands with the unified release.
+# v1 directs older clients to the host update. v2 lists the current packages.
+hosts = []
 for generation in (1, 2):
     name = f"channels/native-v{generation}.json"
-    if name not in files:
-        continue
     channel = signed(name)
     host, index = channel["host"], channel["index"]
     check(channel["product"] == "com.lazyest.apps" and channel["schema"] == generation
           and index["schema"] == 1 and re.fullmatch(r"\d+\.\d+\.\d+", host), "Unexpected channel metadata")
+    hosts.append(host)
     tag = channel["tag"]
     pattern = r"plugins-" if generation == 1 else "v"
     check(re.fullmatch(pattern + r"\d+\.\d+\.\d+", tag), "Invalid channel tag")
@@ -184,4 +184,5 @@ for generation in (1, 2):
               "Invalid module record")
     print("Verified", name, tag, len(modules), "modules")
 
+check(hosts[0] == hosts[1], "Both channels must offer the same host upgrade")
 print("Verified", len(files), "public files")
